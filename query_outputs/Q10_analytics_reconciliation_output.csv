@@ -1,0 +1,44 @@
+query_id,metric,expected,actual,result
+Q01,"Direct contribution INR",15750810.00,15750810.00,PASS
+Q01,"Direct cost INR",16731990.00,16731990.00,PASS
+Q01,"Revenue INR",32482800.00,32482800.00,PASS
+Q01,"Service lines",20000.00,20000.00,PASS
+Q01,"Service units",20000.00,20000.00,PASS
+Q02,"Direct contribution INR",15750810.00,15750810.00,PASS
+Q02,"Direct cost INR",16731990.00,16731990.00,PASS
+Q02,"Revenue INR",32482800.00,32482800.00,PASS
+Q02,"Service lines",20000.00,20000.00,PASS
+Q02,"Service units",20000.00,20000.00,PASS
+Q03,"Completed jobs",10000.00,10000.00,PASS
+Q03,"Direct contribution INR",15750810.00,15750810.00,PASS
+Q03,"Direct cost INR",16731990.00,16731990.00,PASS
+Q03,"Revenue INR",32482800.00,32482800.00,PASS
+Q03,"Service lines",20000.00,20000.00,PASS
+Q03,"Service units",20000.00,20000.00,PASS
+Q04,"Cancelled jobs",1111.00,1111.00,PASS
+Q04,"Closed jobs",11111.00,11111.00,PASS
+Q04,"Completed jobs",10000.00,10000.00,PASS
+Q04,"Late jobs",2974.00,2974.00,PASS
+Q04,"On-time jobs",7026.00,7026.00,PASS
+Q05,"Cancelled jobs",1111.00,1111.00,PASS
+Q05,"Closed jobs",11111.00,11111.00,PASS
+Q05,"Completed jobs",10000.00,10000.00,PASS
+Q05,"Late jobs",2974.00,2974.00,PASS
+Q05,"On-time jobs",7026.00,7026.00,PASS
+Q06,"Active customers",1979.00,1979.00,PASS
+Q06,"Completed visits",10000.00,10000.00,PASS
+Q06,"Registered customers",2000.00,2000.00,PASS
+Q06,"Repeat customers",1770.00,1770.00,PASS
+Q07,"Active customers",1979.00,1979.00,PASS
+Q07,"Completed visits",10000.00,10000.00,PASS
+Q07,"Registered customers",2000.00,2000.00,PASS
+Q07,"Registered vehicles",2500.00,2500.00,PASS
+Q07,"Repeat customers",1770.00,1770.00,PASS
+Q08,"Completed jobs",10000.00,10000.00,PASS
+Q08,"Late jobs",2974.00,2974.00,PASS
+Q08,"On-time jobs",7026.00,7026.00,PASS
+Q08,"Rostered technicians",36.00,36.00,PASS
+Q09,"Completed jobs",10000.00,10000.00,PASS
+Q09,"Late jobs",2974.00,2974.00,PASS
+Q09,"On-time jobs",7026.00,7026.00,PASS
+Q09,"Rostered technicians",36.00,36.00,PASS

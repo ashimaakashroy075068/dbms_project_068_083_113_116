@@ -1,0 +1,11 @@
+service_type_id,service_name,service_category,service_lines,service_units,revenue_inr,direct_cost_inr,direct_contribution_inr,contribution_margin_pct,contribution_rank
+10,"Minor Suspension Repair",Repair,1982,1982,8324400.00,5153200.00,3171200.00,38.10,1
+1,"Basic Scheduled Maintenance",Maintenance,2064,2064,5779200.00,3508800.00,2270400.00,39.29,2
+6,"AC Servicing",Maintenance,1940,1940,3686000.00,1746000.00,1940000.00,52.63,3
+8,"Diagnostic Scan",Diagnostics,1976,1976,2371200.00,691600.00,1679600.00,70.83,4
+2,"Engine Oil and Filter Replacement",Maintenance,2098,2098,3776400.00,2098000.00,1678400.00,44.44,5
+9,"Coolant Replacement",Maintenance,1969,1969,2953500.00,1378300.00,1575200.00,53.33,6
+4,"Wheel Alignment",Maintenance,2012,2012,2012000.00,804800.00,1207200.00,60.00,7
+3,"Brake Inspection",Inspection,2025,2025,1417500.00,506250.00,911250.00,64.29,8
+5,"Tyre Rotation",Maintenance,1956,1956,1173600.00,489000.00,684600.00,58.33,9
+7,"Battery Health Check",Inspection,1978,1978,989000.00,356040.00,632960.00,64.00,10

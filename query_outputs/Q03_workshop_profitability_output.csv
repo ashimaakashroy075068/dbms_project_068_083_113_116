@@ -1,0 +1,4 @@
+workshop_id,workshop_name,city,completed_jobs,service_lines,service_units,revenue_inr,direct_cost_inr,direct_contribution_inr,contribution_margin_pct,revenue_per_completed_job_inr
+3,"TorqueCare Noida",Noida,3365,6840,6840,11061800.00,5682010.00,5379790.00,48.63,3287.31
+2,"TorqueCare Gurugram",Gurugram,3375,6682,6682,10857000.00,5601990.00,5255010.00,48.40,3216.89
+1,"TorqueCare Delhi",Delhi,3260,6478,6478,10564000.00,5447990.00,5116010.00,48.43,3240.49

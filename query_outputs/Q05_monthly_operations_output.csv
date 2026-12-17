@@ -1,0 +1,7 @@
+service_month,closed_jobs,completed_jobs,cancelled_jobs,on_time_jobs,late_jobs,cancellation_rate_pct,on_time_rate_pct,late_rate_pct,avg_turnaround_hours,cancellation_comparison,completion_comparison
+2026-01,1596,1455,141,1054,401,8.83,72.44,27.56,3.53,Eligible,Eligible
+2026-02,1800,1646,154,1163,483,8.56,70.66,29.34,3.63,Eligible,Eligible
+2026-03,2117,1899,218,1340,559,10.30,70.56,29.44,3.63,Eligible,Eligible
+2026-04,2006,1794,212,1255,539,10.57,69.96,30.04,3.61,Eligible,Eligible
+2026-05,2066,1840,226,1275,565,10.94,69.29,30.71,3.63,Eligible,Eligible
+2026-06,1526,1366,160,939,427,10.48,68.74,31.26,3.68,Eligible,Eligible

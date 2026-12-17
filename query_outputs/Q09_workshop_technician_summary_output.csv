@@ -1,0 +1,4 @@
+workshop_name,rostered_technicians,rate_eligible_technicians,completed_jobs,on_time_jobs,late_jobs,completed_jobs_per_rostered_technician,min_completed_jobs_per_technician,max_completed_jobs_per_technician,weighted_on_time_rate_pct,rate_comparison
+"TorqueCare Gurugram",12,12,3375,2372,1003,281.25,257,303,70.28,Eligible
+"TorqueCare Noida",12,12,3365,2389,976,280.42,258,300,71.00,Eligible
+"TorqueCare Delhi",12,12,3260,2265,995,271.67,243,318,69.48,Eligible

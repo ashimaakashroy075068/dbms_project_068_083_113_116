@@ -1,0 +1,4 @@
+customer_city,registered_customers,active_customers,inactive_customers,repeat_customers,single_visit_customers,completed_visits,repeat_service_rate_pct,rate_comparison
+Noida,666,660,6,595,65,3395,90.15,Eligible
+Delhi,667,659,8,589,70,3328,89.38,Eligible
+Gurugram,667,660,7,586,74,3277,88.79,Eligible

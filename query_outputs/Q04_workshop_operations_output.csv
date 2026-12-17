@@ -1,0 +1,4 @@
+workshop_id,workshop_name,city,closed_jobs,completed_jobs,cancelled_jobs,on_time_jobs,late_jobs,cancellation_rate_pct,on_time_rate_pct,late_rate_pct,avg_turnaround_hours,cancellation_comparison,completion_comparison
+2,"TorqueCare Gurugram",Gurugram,3762,3375,387,2372,1003,10.29,70.28,29.72,3.59,Eligible,Eligible
+1,"TorqueCare Delhi",Delhi,3618,3260,358,2265,995,9.89,69.48,30.52,3.61,Eligible,Eligible
+3,"TorqueCare Noida",Noida,3731,3365,366,2389,976,9.81,71.00,29.00,3.65,Eligible,Eligible

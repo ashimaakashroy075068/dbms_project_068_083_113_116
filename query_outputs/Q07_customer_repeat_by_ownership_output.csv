@@ -1,0 +1,3 @@
+ownership_segment,registered_customers,registered_vehicles,active_customers,inactive_customers,repeat_customers,single_visit_customers,completed_visits,repeat_service_rate_pct,rate_comparison
+"Two or more vehicles",500,1000,500,0,493,7,3066,98.60,Eligible
+"One vehicle",1500,1500,1479,21,1277,202,6934,86.34,Eligible

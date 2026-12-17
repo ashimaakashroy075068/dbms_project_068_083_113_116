@@ -1,0 +1,5 @@
+service_category,service_lines,service_units,distinct_services,revenue_inr,direct_cost_inr,direct_contribution_inr,contribution_margin_pct
+Maintenance,12039,12039,6,19380700.00,10024900.00,9355800.00,48.27
+Repair,1982,1982,1,8324400.00,5153200.00,3171200.00,38.10
+Diagnostics,1976,1976,1,2371200.00,691600.00,1679600.00,70.83
+Inspection,4003,4003,2,2406500.00,862290.00,1544210.00,64.17
