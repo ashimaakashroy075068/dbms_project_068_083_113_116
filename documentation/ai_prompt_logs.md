@@ -36,3 +36,11 @@ The group will review suggested design decisions, execute SQL in MySQL, verify a
 ## Phase 5 transition
 
 On 2026-12-17, the student supplied actual Workbench result screenshots for simulated insertion and the DML demonstration. AI reviewed the visible results, checked the repository file inventory and prepared a read-only validation and reconciliation script based on the schema and simulation. Validation execution and exported results remain the student's responsibility.
+
+## Phase 5 completion and Phase 6 preparation
+
+| Date | User prompt (verbatim or excerpt, identified) | Use of AI assistance |
+|---|---|---|
+| 2026-12-17 | "I don't understand which file to execute to get the reconciliation_baseline.csv file." (excerpt) | Identified the already exported second grid of 06_data_validation.sql as the reconciliation baseline; explained how to export the first grid. |
+| 2026-12-17 | "Here is the requested file. Recheck my GitHub repo. I have replaced all the screenshots with the actual CSV files containing the outputs of the scripts." | Reviewed the actual validation export (32 PASS), verified the repository CSV results and finalised the validation notes. |
+| 2026-12-17 | "Proceed to Phase 6." | Prepared nine read-only business queries and a tenth grouped-total reconciliation query, with an execution guide. The student will execute them and supply actual results for subsequent interpretation. |
