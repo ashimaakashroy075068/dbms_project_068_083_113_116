@@ -32,3 +32,7 @@ The group will review suggested design decisions, execute SQL in MySQL, verify a
 | Date | User prompt (verbatim) | Use of AI assistance |
 |---|---|---|
 | 2026-12-17 | "proceed to **Phase 4 — Simulated Data Generation and Insertion. Does it sound reasonable to insert 20000 records across 10 catalogue services** ?" | Interpreted 20,000 as performed-service line items across 10 catalogue services, expanded the synthetic dataset to 35,660 total rows, increased technicians to 36 and updated generation scripts and the BLD. The earlier smaller seed is superseded, not an additional dataset. |
+
+## Phase 5 transition
+
+On 2026-12-17, the student supplied actual Workbench result screenshots for simulated insertion and the DML demonstration. AI reviewed the visible results, checked the repository file inventory and prepared a read-only validation and reconciliation script based on the schema and simulation. Validation execution and exported results remain the student's responsibility.
