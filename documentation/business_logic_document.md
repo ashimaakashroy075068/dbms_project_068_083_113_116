@@ -2,20 +2,20 @@
 
 **Project:** Automobile Aftersales Service Management and Business Analytics  
 **Enterprise:** TorqueCare Auto Services (fictional)  
-**Version:** Proposed v1.0, to be implemented and verified in MySQL  
+**Version:** Proposed v2.0 (expanded simulation), to be implemented and verified in MySQL  
 **Reporting scope:** Closed service jobs with scheduled service dates in January-June 2026.
 
 ## 1. Entities, grain and relationships
 
 | Entity / table | Grain | Primary key | Planned references | Target rows |
 |---|---|---|---|---:|
-| customers | One simulated customer | customer_id | None | 120 |
-| vehicles | One registered vehicle | vehicle_id | customer_id -> customers | 150 |
+| customers | One simulated customer | customer_id | None | 2,000 |
+| vehicles | One registered vehicle | vehicle_id | customer_id -> customers | 2,500 |
 | workshops | One service location | workshop_id | None | 3 |
-| technicians | One technician at one workshop | technician_id | workshop_id -> workshops | 12 |
+| technicians | One technician at one workshop | technician_id | workshop_id -> workshops | 36 |
 | service_types | One catalogue service | service_type_id | None | 10 |
-| service_jobs | One closed service appointment/job | job_id | vehicle_id, workshop_id, technician_id | 600 |
-| service_job_items | One performed service type within a completed job | job_item_id | job_id, service_type_id | 1,080 (target) |
+| service_jobs | One closed service appointment/job | job_id | vehicle_id, workshop_id, technician_id | 11,111 |
+| service_job_items | One performed service type within a completed job | job_item_id | job_id, service_type_id | 20,000 (target) |
 
 Customers can own many vehicles; vehicles can have many jobs; workshops employ technicians and handle jobs; technicians are assigned many jobs; a job contains zero or more service items; service types can appear in many job items. A completed job must have at least one item while a cancelled job has none; this conditional rule will be checked with SQL. Each job must reference a valid vehicle, workshop and assigned technician. The assigned technician must belong to the job's workshop.
 
@@ -56,15 +56,15 @@ Generate records with deterministic SQL in MySQL, without relying on a public da
 | Entity or rule | Planned generation |
 |---|---|
 | Workshops | Three fictional branches, one each in Delhi, Gurugram and Noida |
-| Technicians | Four synthetic technicians per workshop (12 total); balanced initial roster |
-| Customers | 120 placeholder names, such as Customer 001; city cycling among the three cities; registration dates before Jan 2026 |
-| Vehicles | 150 synthetic vehicle identifiers like SIM-V-001; customers 1-120 each receive a vehicle; customers 1-30 receive a second; plausible vehicle classes and model years |
+| Technicians | Twelve synthetic technicians per workshop (36 total); balanced initial roster |
+| Customers | 2,000 placeholder names, such as Customer 0001; city cycling among the three cities; registration dates before Jan 2026 |
+| Vehicles | 2,500 synthetic vehicle identifiers like SIM-V-0001; customers 1-2,000 each receive a vehicle; customers 1-500 receive a second; plausible vehicle classes and model years |
 | Service types | 10 distinct services with fictional price/cost assumptions, e.g. routine service, oil/filter replacement, wheel alignment, brake inspection, tyre rotation, AC servicing and diagnostics |
-| Service jobs | 600 IDs; first 150 cover every vehicle once, remaining 450 preferentially sample vehicles 1-100 using a stable hash of job_id. This creates varied repeat-visit frequencies rather than identical visits per customer. |
-| Job status | Every tenth job is Cancelled; other jobs Completed. Target: 540 Completed, 60 Cancelled (10% cancellation by design). |
+| Service jobs | 11,111 IDs; first 2,500 cover every vehicle once, remaining 8,611 preferentially sample vehicles 1-1,800 using a stable hash of job_id. This creates varied repeat-visit frequencies rather than identical visits per customer. |
+| Job status | Every tenth job is Cancelled; other jobs Completed. Target: 10,000 Completed, 1,111 Cancelled (approximately 10% cancellation by design). |
 | Branch and technician | Choose branch and same-branch technician using independent stable ID-derived values, with no assumption of real staffing behavior |
 | Dates and times | Scheduled dates between 8 January and 23 June 2026; booking 1-7 days earlier; scheduled daytime start; positive promised duration and varied actual duration for completed jobs, including some late completion |
-| Line items | Completed job receives 1 + MOD(job_id - 1, 3) distinct service types; cancelled job receives none. Target 1,080 items. Choose services by stable ID-derived offset; quantity 1 per item for this simulation. |
+| Line items | Completed job receives 1 + MOD(job_id - 1, 3) distinct service types; cancelled job receives none. Target exactly 20,000 items. Choose services by stable ID-derived offset; quantity 1 per item for this simulation. |
 | Line amounts | Copy the catalogue selling price and estimated direct cost into transaction-level fields at generation time; these are historical price/cost snapshots. No taxes or discounts. |
 
 These are planned simulation assumptions, not observed results. Status and repeat-visit patterns are intentionally generated. Exact final counts, distributions, and all rule checks will be recorded after executing the SQL scripts. If implementation differs from this plan, update this document and disclose the difference before analysis.
@@ -98,3 +98,9 @@ Avoid join multiplication: job-level KPIs are computed at job grain, while monet
 ## 7. Limitations
 
 The data is synthetic; derived trends reflect our simulation rules and do not establish industry relationships or causality. Revenue excludes payment collection, taxes and discounts. Direct costs exclude fixed costs, overhead, payroll and inventory; direct contribution is not net profit. No vehicle transfer history, customer inactivity beyond the period, technician hours or detailed labor scheduling is modelled.
+
+## 8. Expanded volume decision (v2.0)
+
+The group requested a larger dataset covering 20,000 performed service items across the ten distinct catalogue services. The seven-table design, foreign keys and business logic remain unchanged. The planned technician roster was increased to 12 per workshop to make the larger service volume more plausible (approximately 20 completed jobs per workshop per scheduled calendar day across the 167-day scheduled-date window). The simulation is not a capacity or labor-scheduling model and does not measure direct technician working hours.
+
+Planned total: 35,660 business rows, including 11,111 closed jobs and 20,000 service items. Every tenth job is cancelled. Of the remaining 10,000 completed jobs, 3,333 have one item, 3,334 have two, and 3,333 have three; this gives exactly 20,000 line items under the specified generation rule. Catalogue prices and cost assumptions remain illustrative. Actual counts will be verified in MySQL after execution.

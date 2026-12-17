@@ -20,3 +20,15 @@ The group will review suggested design decisions, execute SQL in MySQL, verify a
 |---|---|---|
 | 2026-12-17 | "I don't see the five files from the Phase 2 ZIP package you shared in the previous response. I couldn't check the version. Elaborate on it." | Re-shared design files and explained checking the MySQL Server version in Workbench. |
 | 2026-12-17 | "The 5 files have been uploaded to GitHub and my MySQL version is 8.0.46" | Verified the repository file inventory and prepared MySQL-compatible DDL, physical design and a data dictionary. Actual SQL execution to be completed by the group. |
+
+## Phase 4 update
+
+| Date | User prompt (verbatim) | Use of AI assistance |
+|---|---|---|
+| 2026-12-17 | "proceed to **Phase 4 — Simulated Data Generation and Insertion**" | Prepared deterministic MySQL-only data insertion and transactional DML demonstration scripts, with generation assumptions, a pre-insert emptiness check and expected/actual verification commands. The student will run and capture the actual results. |
+
+## Expanded dataset decision
+
+| Date | User prompt (verbatim) | Use of AI assistance |
+|---|---|---|
+| 2026-12-17 | "proceed to **Phase 4 — Simulated Data Generation and Insertion. Does it sound reasonable to insert 20000 records across 10 catalogue services** ?" | Interpreted 20,000 as performed-service line items across 10 catalogue services, expanded the synthetic dataset to 35,660 total rows, increased technicians to 36 and updated generation scripts and the BLD. The earlier smaller seed is superseded, not an additional dataset. |
