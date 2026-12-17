@@ -1,0 +1,22 @@
+Table,"Create Table"
+service_jobs,"CREATE TABLE `service_jobs` (
+  `job_id` int unsigned NOT NULL AUTO_INCREMENT,
+  `vehicle_id` int unsigned NOT NULL,
+  `workshop_id` int unsigned NOT NULL,
+  `technician_id` int unsigned NOT NULL,
+  `booked_at` datetime NOT NULL,
+  `scheduled_at` datetime NOT NULL,
+  `promised_at` datetime NOT NULL,
+  `completed_at` datetime DEFAULT NULL,
+  `status` varchar(12) NOT NULL,
+  PRIMARY KEY (`job_id`),
+  KEY `idx_jobs_vehicle` (`vehicle_id`),
+  KEY `idx_jobs_workshop_status` (`workshop_id`,`status`,`scheduled_at`),
+  KEY `idx_jobs_technician_workshop` (`technician_id`,`workshop_id`),
+  CONSTRAINT `fk_jobs_technician_workshop` FOREIGN KEY (`technician_id`, `workshop_id`) REFERENCES `technicians` (`technician_id`, `workshop_id`) ON DELETE RESTRICT ON UPDATE RESTRICT,
+  CONSTRAINT `fk_jobs_vehicle` FOREIGN KEY (`vehicle_id`) REFERENCES `vehicles` (`vehicle_id`) ON DELETE RESTRICT ON UPDATE RESTRICT,
+  CONSTRAINT `fk_jobs_workshop` FOREIGN KEY (`workshop_id`) REFERENCES `workshops` (`workshop_id`) ON DELETE RESTRICT ON UPDATE RESTRICT,
+  CONSTRAINT `chk_jobs_completion` CHECK ((((`status` = _utf8mb4'Completed') and (`completed_at` is not null) and (`completed_at` >= `scheduled_at`)) or ((`status` = _utf8mb4'Cancelled') and (`completed_at` is null)))),
+  CONSTRAINT `chk_jobs_schedule` CHECK (((`booked_at` <= `scheduled_at`) and (`scheduled_at` <= `promised_at`))),
+  CONSTRAINT `chk_jobs_status` CHECK ((`status` in (_utf8mb4'Completed',_utf8mb4'Cancelled')))
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_ai_ci"

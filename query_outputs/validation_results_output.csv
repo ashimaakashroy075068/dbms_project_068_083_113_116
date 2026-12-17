@@ -1,0 +1,33 @@
+check_id,metric,expected,actual,result
+V01,"Customer count",2000,2000,PASS
+V02,"Vehicle count",2500,2500,PASS
+V03,"Workshop count",3,3,PASS
+V04,"Technician count",36,36,PASS
+V05,"Catalogue service count",10,10,PASS
+V06,"Service job count",11111,11111,PASS
+V07,"Service line count",20000,20000,PASS
+V08,"All business rows",35660,35660,PASS
+V09,"Completed jobs",10000,10000,PASS
+V10,"Cancelled jobs",1111,1111,PASS
+V11,"Duplicate or null primary key extras",0,0,PASS
+V12,"Duplicate business key extras",0,0,PASS
+V13,"Rows missing required fields",0,0,PASS
+V14,"Invalid master fields or categories",0,0,PASS
+V15,"Vehicles without a customer",0,0,PASS
+V16,"Technicians without a workshop",0,0,PASS
+V17,"Jobs without a vehicle",0,0,PASS
+V18,"Jobs without a workshop",0,0,PASS
+V19,"Jobs with invalid technician-workshop link",0,0,PASS
+V20,"Items without a job",0,0,PASS
+V21,"Items without a catalogue service",0,0,PASS
+V22,"Invalid job statuses",0,0,PASS
+V23,"Invalid booking, promise or study-period dates",0,0,PASS
+V24,"Invalid completion date or status",0,0,PASS
+V25,"Jobs booked before customer registration",0,0,PASS
+V26,"Invalid catalogue prices or costs",0,0,PASS
+V27,"Invalid item quantities, prices or costs",0,0,PASS
+V28,"Item price/cost snapshot mismatches",0,0,PASS
+V29,"Cancelled jobs with items",0,0,PASS
+V30,"Completed jobs with invalid item counts",0,0,PASS
+V31,"Catalogue services used",10,10,PASS
+V32,"Workshops without exactly 12 technicians",0,0,PASS

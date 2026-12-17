@@ -1,0 +1,13 @@
+metric,expected,actual,result
+customers,2000,2000,PASS
+vehicles,2500,2500,PASS
+workshops,3,3,PASS
+technicians,36,36,PASS
+service_types,10,10,PASS
+service_jobs,11111,11111,PASS
+service_job_items,20000,20000,PASS
+all_business_rows,35660,35660,PASS
+completed_jobs,10000,10000,PASS
+cancelled_jobs,1111,1111,PASS
+cancelled_jobs_with_items,0,0,PASS
+completed_jobs_with_invalid_item_count,0,0,PASS

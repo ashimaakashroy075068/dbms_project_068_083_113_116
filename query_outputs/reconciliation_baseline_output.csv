@@ -1,0 +1,19 @@
+metric,metric_value,unit
+"Closed jobs",11111.00,jobs
+"Completed jobs",10000.00,jobs
+"Cancelled jobs",1111.00,jobs
+"On-time completed jobs",7026.00,jobs
+"Late completed jobs",2974.00,jobs
+"Cancellation rate",10.00,%
+"On-time completion rate",70.26,%
+"Average elapsed turnaround",3.62,hours
+"Completed service lines",20000.00,lines
+"Service units performed",20000.00,units
+"Modelled billed revenue",32482800.00,INR
+"Estimated direct cost",16731990.00,INR
+"Direct contribution",15750810.00,INR
+"Direct contribution margin",48.49,%
+"Registered customers",2000.00,customers
+"Active customers with >=1 completed job",1979.00,customers
+"Repeat customers with >=2 completed jobs",1770.00,customers
+"Repeat-service rate among active customers",89.44,%
